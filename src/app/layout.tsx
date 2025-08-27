@@ -1,18 +1,13 @@
 import type { Metadata } from "next";
-import { Geist, Geist_Mono } from "next/font/google";
-import { ChakraProvider } from '@chakra-ui/react';
-import theme from '@/styles/theme';
+import '@fontsource/inter/400.css';
+import '@fontsource/inter/500.css';
+import '@fontsource/inter/600.css';
+import '@fontsource/inter/700.css';
+import { ChakraProvider } from '@/components/providers/ChakraProvider';
+import { AuthProvider } from '@/hooks/useAuth';
 import "./globals.css";
 
-const geistSans = Geist({
-  variable: "--font-geist-sans",
-  subsets: ["latin"],
-});
-
-const geistMono = Geist_Mono({
-  variable: "--font-geist-mono",
-  subsets: ["latin"],
-});
+// Font variables removed - using Inter from @fontsource
 
 export const metadata: Metadata = {
   title: "Kıvılcım - Akıllı Mentor Eşleştirme Platformu",
@@ -25,10 +20,12 @@ export default function RootLayout({
   children: React.ReactNode;
 }>) {
   return (
-    <html lang="tr">
-      <body className={`${geistSans.variable} ${geistMono.variable}`}>
-        <ChakraProvider theme={theme}>
-          {children}
+    <html lang="tr" suppressHydrationWarning>
+      <body suppressHydrationWarning>
+        <ChakraProvider>
+          <AuthProvider>
+            {children}
+          </AuthProvider>
         </ChakraProvider>
       </body>
     </html>
