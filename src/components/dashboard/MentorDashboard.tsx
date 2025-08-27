@@ -72,7 +72,7 @@ const RequestCard: React.FC<RequestCardProps> = ({
               <Avatar size="md" name="Menti" bg="accent.400" />
               <VStack align="start" spacing={1}>
                 <Text fontWeight="bold">Yeni Mentorluk Talebi</Text>
-                <Text fontSize="sm" color="neutral.600">
+                <Text fontSize="sm" color="gray.600">
                   {formatDate(request.createdAt)}
                 </Text>
               </VStack>
@@ -84,7 +84,7 @@ const RequestCard: React.FC<RequestCardProps> = ({
 
           {/* Message */}
           {request.message && (
-            <Box p={3} bg="neutral.50" borderRadius="md">
+            <Box p={3} bg="gray.50" borderRadius="md">
               <Text fontSize="sm" fontStyle="italic">
                 "{request.message}"
               </Text>
@@ -106,7 +106,7 @@ const RequestCard: React.FC<RequestCardProps> = ({
                     bg="accent.400"
                     mt="0.5"
                   />
-                  <Text fontSize="sm" color="neutral.600">
+                  <Text fontSize="sm" color="gray.600">
                     {reason}
                   </Text>
                 </HStack>
@@ -284,7 +284,7 @@ export const MentorDashboard: React.FC = () => {
         <Text fontSize="3xl" fontWeight="bold" color="brand.500">
           Mentor Dashboard
         </Text>
-        <Text color="neutral.600">
+        <Text color="gray.600">
           Mentorluk taleplerinizi yönetin ve mentilerinizle iletişim kurun
         </Text>
       </VStack>
@@ -410,7 +410,7 @@ export const MentorDashboard: React.FC = () => {
                               <Avatar size="md" name="Menti" bg="green.400" />
                               <VStack align="start" spacing={1}>
                                 <Text fontWeight="bold">Aktif Mentorluk</Text>
-                                <Text fontSize="sm" color="neutral.600">
+                                <Text fontSize="sm" color="gray.600">
                                   Başlama: {request.respondedAt ? 
                                     new Date(request.respondedAt).toLocaleDateString('tr-TR') : 
                                     'Bilinmiyor'
