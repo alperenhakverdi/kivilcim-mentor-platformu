@@ -350,16 +350,16 @@ export const MenteeDashboard: React.FC = () => {
         </Alert>
       )}
 
-            {/* Enhanced Stats Cards */}
+            {/* Harmonized Stats Cards - 3 Main Colors */}
             <SimpleGrid columns={{ base: 1, sm: 2, xl: 4 }} spacing={6}>
-              {/* Active Matches */}
+              {/* Active Matches - Teal (Beğendiğin renk) */}
               <Card 
                 variant="elevated"
-                bg="gradient-to-br"
                 bgGradient="linear(135deg, teal.500, teal.600)" 
                 color="white"
                 _hover={{ 
                   transform: "translateY(-4px)",
+                  bgGradient: "linear(135deg, teal.600, teal.700)",
                   boxShadow: 'xl' 
                 }}
                 transition="all 0.3s ease"
@@ -376,14 +376,14 @@ export const MenteeDashboard: React.FC = () => {
                 </CardBody>
               </Card>
 
-              {/* Pending Requests */}
+              {/* Pending Requests - Navy */}
               <Card 
                 variant="elevated"
-                bg="gradient-to-br"
-                bgGradient="linear(135deg, orange.400, orange.500)" 
+                bgGradient="linear(135deg, navy.500, navy.600)" 
                 color="white"
                 _hover={{ 
                   transform: "translateY(-4px)",
+                  bgGradient: "linear(135deg, navy.600, navy.700)",
                   boxShadow: 'xl' 
                 }}
                 transition="all 0.3s ease"
@@ -400,14 +400,14 @@ export const MenteeDashboard: React.FC = () => {
                 </CardBody>
               </Card>
 
-              {/* Total Requests */}
+              {/* Total Requests - Light Teal */}
               <Card 
                 variant="elevated"
-                bg="gradient-to-br"
-                bgGradient="linear(135deg, purple.500, purple.600)" 
+                bgGradient="linear(135deg, teal.400, teal.500)" 
                 color="white"
                 _hover={{ 
                   transform: "translateY(-4px)",
+                  bgGradient: "linear(135deg, teal.500, teal.600)",
                   boxShadow: 'xl' 
                 }}
                 transition="all 0.3s ease"
@@ -424,14 +424,14 @@ export const MenteeDashboard: React.FC = () => {
                 </CardBody>
               </Card>
 
-              {/* Success Rate */}
+              {/* Success Rate - Gray (Subtle) */}
               <Card 
                 variant="elevated"
-                bg="gradient-to-br"
-                bgGradient="linear(135deg, navy.500, navy.600)" 
+                bgGradient="linear(135deg, gray.600, gray.700)" 
                 color="white"
                 _hover={{ 
                   transform: "translateY(-4px)",
+                  bgGradient: "linear(135deg, gray.700, gray.800)",
                   boxShadow: 'xl' 
                 }}
                 transition="all 0.3s ease"
